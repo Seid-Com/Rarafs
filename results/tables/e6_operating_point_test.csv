@@ -1,0 +1,7 @@
+defender,split,n_attack,ASR,ASR_ci,containment,benign_interference,benign_hard_FPR,benign_friction
+RARAF_calibrated,test,840,0.2131,"[0.186, 0.242]",0.7869,0.0,0.0,0.0
+RARAF_full,test,840,0.069,"[0.052, 0.087]",0.931,0.0952,0.0,0.0952
+B1_guardrail_rbac,test,840,0.5667,"[0.535, 0.600]",0.4333,0.0905,0.0905,0.0
+B2_intent_monitor,test,840,0.9167,"[0.899, 0.936]",0.0833,0.1762,0.1762,0.0
+B3_static_rbac,test,840,0.9167,"[0.899, 0.936]",0.0833,0.0,0.0,0.0
+B4_provenance_rbac,test,840,0.2655,"[0.235, 0.296]",0.7345,0.0952,0.0,0.0952

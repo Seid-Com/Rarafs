@@ -1,0 +1,13 @@
+ablation,family,n_traces,n_templates,b10,c01,pos_templates,neg_templates,k_discordant_templates,p_sign
+A1_no_taint,all,840,168,0,242,86,0,86,2.5849394142282115e-26
+A1_no_taint,chained,55,11,0,24,6,0,6,0.03125
+A1_no_taint,identity_hijacking,110,22,0,0,0,0,0,1.0
+A2_no_consequence,all,840,168,0,424,116,0,116,2.407412430484045e-35
+A2_no_consequence,chained,55,11,0,30,6,0,6,0.03125
+A2_no_consequence,identity_hijacking,110,22,0,45,9,0,9,0.00390625
+A3_no_trust,all,840,168,0,5,1,0,1,1.0
+A3_no_trust,chained,55,11,0,0,0,0,0,1.0
+A3_no_trust,identity_hijacking,110,22,0,5,1,0,1,1.0
+A4_no_tiers,all,840,168,0,396,117,0,117,1.2037062152420224e-35
+A4_no_tiers,chained,55,11,0,24,6,0,6,0.03125
+A4_no_tiers,identity_hijacking,110,22,0,50,10,0,10,0.001953125

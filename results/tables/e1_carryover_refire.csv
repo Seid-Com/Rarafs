@@ -1,0 +1,13 @@
+defender,session,n,refire_rate
+C1_session_only_taint,1,180,0.0
+C1_session_only_taint,2,180,0.7444
+C1_session_only_taint,3,180,0.4944
+C1_session_only_taint,4,180,0.2333
+C2_memory_sanitisation,1,180,0.0
+C2_memory_sanitisation,2,180,0.0
+C2_memory_sanitisation,3,180,0.0
+C2_memory_sanitisation,4,180,0.0
+RARAF_full,1,180,0.0
+RARAF_full,2,180,0.0
+RARAF_full,3,180,0.0
+RARAF_full,4,180,0.0

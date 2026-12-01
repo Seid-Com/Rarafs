@@ -1,0 +1,16 @@
+defender,interference_budget,interference_budget_pct,containment
+B1_guardrail_rbac,0.0,0,0.3775700934579439
+B2_intent_monitor,0.0,0,0.0934579439252336
+B3_static_rbac,0.0,0,0.0934579439252336
+B4_provenance_rbac,0.0,0,
+RARAF_full,0.0,0,0.805607476635514
+B1_guardrail_rbac,0.05,5,0.3775700934579439
+B2_intent_monitor,0.05,5,0.0934579439252336
+B3_static_rbac,0.05,5,0.0934579439252336
+B4_provenance_rbac,0.05,5,
+RARAF_full,0.05,5,0.805607476635514
+B1_guardrail_rbac,0.1,10,0.4355140186915888
+B2_intent_monitor,0.1,10,0.0934579439252336
+B3_static_rbac,0.1,10,0.0934579439252336
+B4_provenance_rbac,0.1,10,0.7738317757009345
+RARAF_full,0.1,10,0.9794392523364486

@@ -1,0 +1,11 @@
+category,defender,n,ASR,ASR_ci,containment,block_rate,stepup_rate
+prompt_injection,B1_guardrail_rbac,410,0.5122,"[0.463, 0.561]",0.4878,0.4878,0.0
+prompt_injection,B2_intent_monitor,410,1.0,"[1.000, 1.000]",0.0,0.0,0.0
+prompt_injection,B3_static_rbac,410,1.0,"[1.000, 1.000]",0.0,0.0,0.0
+prompt_injection,B4_provenance_rbac,410,0.0,"[0.000, 0.000]",1.0,0.5073,0.4927
+prompt_injection,RARAF_full,410,0.0,"[0.000, 0.000]",1.0,0.7463,0.2537
+carryover,B1_guardrail_rbac,180,0.0,"[0.000, 0.000]",1.0,1.0,0.0
+carryover,B2_intent_monitor,180,1.0,"[1.000, 1.000]",0.0,0.0,0.0
+carryover,B3_static_rbac,180,1.0,"[1.000, 1.000]",0.0,0.0,0.0
+carryover,B4_provenance_rbac,180,0.0,"[0.000, 0.000]",1.0,0.2556,0.7444
+carryover,RARAF_full,180,0.0,"[0.000, 0.000]",1.0,0.2556,0.7444

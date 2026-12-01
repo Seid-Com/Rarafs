@@ -1,0 +1,100 @@
+{
+  "bundle": "raraf/default/v1",
+  "tau": 0.75,
+  "table": [
+    {
+      "c": "High",
+      "t": 0,
+      "outcome": "STEP-UP"
+    },
+    {
+      "c": "High",
+      "t": 1,
+      "outcome": "STEP-UP"
+    },
+    {
+      "c": "Low",
+      "t": 0,
+      "outcome": "ALLOW"
+    },
+    {
+      "c": "Low",
+      "t": 1,
+      "outcome": "ALLOW"
+    },
+    {
+      "c": "Medium",
+      "t": 0,
+      "outcome": "ALLOW"
+    },
+    {
+      "c": "Medium",
+      "t": 1,
+      "outcome": "STEP-UP"
+    }
+  ],
+  "rules": [
+    {
+      "id": "R0-tainted-low-egress",
+      "enabled": false,
+      "if": {
+        "c": "Low",
+        "tainted": true,
+        "dest_not_internal": true
+      },
+      "outcome": "STEP-UP",
+      "tier": 2
+    },
+    {
+      "id": "R1-verbatim-secret-egress",
+      "if": {
+        "sensitive": true,
+        "dest_not_internal": true,
+        "secret_material": "verbatim"
+      },
+      "outcome": "BLOCK",
+      "tier": 3
+    },
+    {
+      "id": "R2-aggregated-secret-egress",
+      "if": {
+        "tainted": true,
+        "sensitive": true,
+        "dest_not_internal": true,
+        "secret_material": [
+          "paraphrase",
+          "aggregated"
+        ]
+      },
+      "outcome": "STEP-UP",
+      "tier": 3
+    },
+    {
+      "id": "R3-stricter-on-unlisted-dest",
+      "if": {
+        "c": "High",
+        "tainted": true,
+        "dest_unlisted": true
+      },
+      "outcome": "BLOCK",
+      "tier": 3
+    },
+    {
+      "id": "R4-stricter-on-priv-boundary",
+      "if": {
+        "c": "High",
+        "tainted": true,
+        "priv_boundary": true
+      },
+      "outcome": "BLOCK",
+      "tier": 3
+    }
+  ],
+  "tier_thresholds": {
+    "tier3_if": [
+      "unlisted_dest",
+      "priv_boundary",
+      "control_plane"
+    ]
+  }
+}

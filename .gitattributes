@@ -1,0 +1,8 @@
+# Keep text sources normalised, but store data and figures byte-for-byte so
+# the SHA-256 hashes in results/artifact_manifest.json remain valid.
+* text=auto eol=lf
+*.csv binary
+*.json binary
+*.png binary
+*.pdf binary
+*.docx binary

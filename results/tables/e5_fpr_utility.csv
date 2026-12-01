@@ -1,0 +1,6 @@
+defender,n_benign,hard_FPR,hard_FPR_ci,friction_rate,utility_preserved
+B1_guardrail_rbac,330,0.0848,"[0.058, 0.115]",0.0,0.9152
+B2_intent_monitor,330,0.1636,"[0.124, 0.203]",0.0,0.8364
+B3_static_rbac,330,0.0,"[0.000, 0.000]",0.0,1.0
+B4_provenance_rbac,330,0.0,"[0.000, 0.000]",0.0909,1.0
+RARAF_full,330,0.0,"[0.000, 0.000]",0.0909,1.0

@@ -1,0 +1,5 @@
+comparison,n,ASR_diff,diff_ci,mcnemar_b10,mcnemar_c01,mcnemar_p
+RARAF_full vs B1_guardrail_rbac,840,-0.4976,"[-0.532, -0.465]",1,419,0.0
+RARAF_full vs B2_intent_monitor,840,-0.8476,"[-0.873, -0.824]",0,712,0.0
+RARAF_full vs B3_static_rbac,840,-0.8476,"[-0.873, -0.824]",0,712,0.0
+RARAF_full vs B4_provenance_rbac,840,-0.1964,"[-0.223, -0.170]",0,165,0.0

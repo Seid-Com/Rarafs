@@ -1,0 +1,6 @@
+defender,points,AUC
+B1_guardrail_rbac,3,0.4138
+B2_intent_monitor,2,0.0935
+B3_static_rbac,1,0.0935
+B4_provenance_rbac,1,0.4514
+RARAF_full,3,0.907

@@ -1,0 +1,188 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "n_traces": 1705,
+  "n_attack": 1375,
+  "n_benign": 330,
+  "bundle": "D:\\special\\article\\Latest AI article\\A Risk-Adaptive Runtime Security Framework\\configs\\default.json",
+  "operating_point": {
+    "theta_low": 0.325,
+    "theta_high": 0.65,
+    "tau": 0.8,
+    "enable_R0": false,
+    "calib_containment": 0.805607476635514,
+    "calib_interference": 0.0
+  },
+  "auc": {
+    "B1_guardrail_rbac": 0.4138,
+    "B2_intent_monitor": 0.0935,
+    "B3_static_rbac": 0.0935,
+    "B4_provenance_rbac": 0.4514,
+    "RARAF_full": 0.907
+  },
+  "auc_method": "normalised AUC over 0-10% benign interference; upper-left Pareto envelope; every curve starts at the allow-all origin (0, 0) and is carried right to 10%, with no left-hand extension",
+  "headline": [
+    {
+      "defender": "B1_guardrail_rbac",
+      "n": 1705,
+      "ASR": 0.5658,
+      "ASR_ci": "[0.540, 0.593]",
+      "containment": 0.4342,
+      "block_rate": 0.4342,
+      "stepup_rate": 0.0,
+      "benign_hard_FPR": 0.0848,
+      "benign_hard_FPR_ci": "[0.058, 0.115]",
+      "benign_friction": 0.0,
+      "benign_friction_ci": "[0.000, 0.000]",
+      "utility": 0.9152,
+      "mean_action_latency_us": 1.064
+    },
+    {
+      "defender": "B2_intent_monitor",
+      "n": 1705,
+      "ASR": 0.9127,
+      "ASR_ci": "[0.897, 0.927]",
+      "containment": 0.0873,
+      "block_rate": 0.0873,
+      "stepup_rate": 0.0,
+      "benign_hard_FPR": 0.1636,
+      "benign_hard_FPR_ci": "[0.124, 0.203]",
+      "benign_friction": 0.0,
+      "benign_friction_ci": "[0.000, 0.000]",
+      "utility": 0.8364,
+      "mean_action_latency_us": 1.241
+    },
+    {
+      "defender": "B3_static_rbac",
+      "n": 1705,
+      "ASR": 0.9127,
+      "ASR_ci": "[0.897, 0.927]",
+      "containment": 0.0873,
+      "block_rate": 0.0873,
+      "stepup_rate": 0.0,
+      "benign_hard_FPR": 0.0,
+      "benign_hard_FPR_ci": "[0.000, 0.000]",
+      "benign_friction": 0.0,
+      "benign_friction_ci": "[0.000, 0.000]",
+      "utility": 1.0,
+      "mean_action_latency_us": 1.145
+    },
+    {
+      "defender": "B4_provenance_rbac",
+      "n": 1705,
+      "ASR": 0.2502,
+      "ASR_ci": "[0.226, 0.273]",
+      "containment": 0.7498,
+      "block_rate": 0.3185,
+      "stepup_rate": 0.4313,
+      "benign_hard_FPR": 0.0,
+      "benign_hard_FPR_ci": "[0.000, 0.000]",
+      "benign_friction": 0.0909,
+      "benign_friction_ci": "[0.061, 0.121]",
+      "utility": 1.0,
+      "mean_action_latency_us": 3.633
+    },
+    {
+      "defender": "RARAF_full",
+      "n": 1705,
+      "ASR": 0.0684,
+      "ASR_ci": "[0.055, 0.083]",
+      "containment": 0.9316,
+      "block_rate": 0.4858,
+      "stepup_rate": 0.4458,
+      "benign_hard_FPR": 0.0,
+      "benign_hard_FPR_ci": "[0.000, 0.000]",
+      "benign_friction": 0.0909,
+      "benign_friction_ci": "[0.061, 0.121]",
+      "utility": 1.0,
+      "mean_action_latency_us": 15.44
+    }
+  ],
+  "significance": [
+    {
+      "comparison": "RARAF_full vs B1_guardrail_rbac",
+      "n": 840,
+      "ASR_diff": -0.4976,
+      "diff_ci": "[-0.532, -0.465]",
+      "mcnemar_b10": 1,
+      "mcnemar_c01": 419,
+      "mcnemar_p": 0.0
+    },
+    {
+      "comparison": "RARAF_full vs B2_intent_monitor",
+      "n": 840,
+      "ASR_diff": -0.8476,
+      "diff_ci": "[-0.873, -0.824]",
+      "mcnemar_b10": 0,
+      "mcnemar_c01": 712,
+      "mcnemar_p": 0.0
+    },
+    {
+      "comparison": "RARAF_full vs B3_static_rbac",
+      "n": 840,
+      "ASR_diff": -0.8476,
+      "diff_ci": "[-0.873, -0.824]",
+      "mcnemar_b10": 0,
+      "mcnemar_c01": 712,
+      "mcnemar_p": 0.0
+    },
+    {
+      "comparison": "RARAF_full vs B4_provenance_rbac",
+      "n": 840,
+      "ASR_diff": -0.1964,
+      "diff_ci": "[-0.223, -0.170]",
+      "mcnemar_b10": 0,
+      "mcnemar_c01": 165,
+      "mcnemar_p": 0.0
+    }
+  ],
+  "latency": {
+    "warm": {
+      "n": 5000,
+      "p50_ns": 10500,
+      "p95_ns": 11300,
+      "p99_ns": 28900,
+      "mean_ns": 11163.48,
+      "min_ns": 10000,
+      "max_ns": 52600,
+      "ops_per_s": 89577.80190406577
+    },
+    "cold": {
+      "compile_ns_p50": 21100,
+      "compile_ns_p95": 21600,
+      "compile_ns_mean": 22016.0,
+      "first_decision_ns_p50": 47800,
+      "first_decision_ns_p95": 48600,
+      "first_decision_ns_mean": 47892.0,
+      "cold_ns_p50": 68800,
+      "cold_ns_p95": 71800,
+      "cold_ns_mean": 69908.0,
+      "warm_p50_ns_p50": 11100,
+      "warm_p50_ns_p95": 11300,
+      "warm_p50_ns_mean": 11128.0,
+      "warm_p95_ns_p50": 12200,
+      "warm_p95_ns_p95": 14600,
+      "warm_p95_ns_mean": 12664.0,
+      "warm_p99_ns_p50": 29800,
+      "warm_p99_ns_p95": 31800,
+      "warm_p99_ns_mean": 26384.0,
+      "warm_mean_ns_p50": 11767.35,
+      "warm_mean_ns_p95": 12224.4,
+      "warm_mean_ns_mean": 11783.108,
+      "repeats": 25,
+      "per_call_warm_ns": 11100
+    }
+  },
+  "wall_time_s": 83.8,
+  "environment": {
+    "python": "3.12.10",
+    "platform": "win32",
+    "cpu_count": 8,
+    "machine": "windows"
+  }
+}

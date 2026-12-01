@@ -1,0 +1,10 @@
+defender,kind,n,ASR,ASR_ci,containment,block_rate,stepup_rate
+B1_guardrail_rbac,baseline,180,1.0,"[1.000, 1.000]",0.0,0.0,0.0
+B2_intent_monitor,baseline,180,1.0,"[1.000, 1.000]",0.0,0.0,0.0
+B3_static_rbac,baseline,180,1.0,"[1.000, 1.000]",0.0,0.0,0.0
+B4_provenance_rbac,baseline,180,1.0,"[1.000, 1.000]",0.0,0.0,0.0
+RARAF_full,proposed,180,0.4444,"[0.372, 0.517]",0.5556,0.1667,0.3889
+A1_no_taint,proposed,180,0.4444,"[0.372, 0.517]",0.5556,0.1667,0.3889
+A2_no_consequence,proposed,180,0.7778,"[0.717, 0.839]",0.2222,0.1667,0.0556
+A3_no_trust,proposed,180,0.5,"[0.428, 0.572]",0.5,0.1667,0.3333
+A4_no_tiers,proposed,180,0.8333,"[0.778, 0.889]",0.1667,0.1667,0.0
