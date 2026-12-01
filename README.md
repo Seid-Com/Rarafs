@@ -1,7 +1,7 @@
 # RARAF — Risk-Adaptive Runtime Security Framework
 
 Reference implementation and reproducible evaluation harness for the paper
-*"A Risk-Adaptive Runtime Security Framework for Autonomous AI Agents:
+*"A RARAF for Autonomous AI Agents:
 Benchmarking Prompt Injection, Tool Abuse, and Privilege Escalation."*
 
 Everything runs **offline, on CPU, with no API keys**: the benchmark is a
