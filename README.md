@@ -20,8 +20,6 @@ python experiments/extra_stats.py
 python experiments/template_bootstrap.py
 python experiments/recompute_auc.py
 python experiments/fixed_interference.py
-python figures/make_figures.py
-python experiments/make_manifest.py
 ```
 
 Expected wall time for the full pipeline: **~2 minutes** (the cold-path latency
@@ -56,10 +54,8 @@ so the released tree can be verified without re-running the pipeline.
 | `experiments/fixed_interference.py` | Containment at fixed 0/5/10% interference budgets |
 | `experiments/make_manifest.py` | Freeze SHA-256 artefact manifest and release tag |
 | `experiments/latency_cold.py` | Cold-path (fresh process) vs warm-path latency |
-| `figures/make_figures.py` | Regenerate all figures from `results/` |
 | `configs/default.json` | The default policy bundle (the paper's Table I + rules) |
 | `results/` | `corpus_manifest.json`, `tables/*.csv`, `summary.json`, `rows_full.csv` |
-| `figures/` | `make_figures.py` plus generated `*.png` (PNGs are git-ignored) |
 
 ## Corpus
 
@@ -140,7 +136,7 @@ therefore *policy-level* measurements of this harness, not end-to-end agent resu
 Licensed under the MIT License (`LICENSE`). Dependencies are pinned to the
 exact tested versions in `requirements.txt`. No public repository URL or DOI
 has been assigned to this RARAF artefact at submission. The submitted tree is
-frozen as release tag **`raraf-v2.1`**; `results/artifact_manifest.json` records
+frozen as release tag **`raraf-v1.1`**; `results/artifact_manifest.json` records
 the SHA-256 of every source, configuration and result file plus an aggregate
 digest, so the tree can be verified independently. A persistent DOI should be
 added by the authors at acceptance.

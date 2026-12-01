@@ -2,7 +2,7 @@
 
     python -m experiments.make_manifest [--out results]
 
-The manifest itself and generated figure PNGs are excluded from the digest.
+The manifest itself and git-ignored files are excluded from the digest.
 """
 import argparse
 import hashlib
@@ -10,8 +10,8 @@ import json
 import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DIRS = ('raraf', 'experiments', 'figures', 'configs')
-FILES = ('.gitattributes', '.gitignore', 'README.md', 'requirements.txt', 'LICENSE')
+DIRS = ('raraf', 'experiments', 'configs')
+FILES = ('README.md', 'requirements.txt', 'LICENSE')
 
 
 def sha256(path):
@@ -28,8 +28,6 @@ def collect(root, out):
         for base, _, names in os.walk(os.path.join(root, d)):
             for name in names:
                 if name.endswith('.pyc') or '__pycache__' in base:
-                    continue
-                if d == 'figures' and name.endswith('.png'):
                     continue
                 paths.append(os.path.join(base, name))
     for f in FILES:
@@ -59,7 +57,7 @@ def main():
 
     by_rel, agg = collect(ROOT, args.out)
     manifest = {
-        'release_tag': 'raraf-v2.1',
+        'release_tag': 'raraf-v1.1',
         'algorithm': 'sha256',
         'n_files': len(by_rel),
         'aggregate_sha256': agg,
